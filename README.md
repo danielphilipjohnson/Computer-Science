@@ -1,38 +1,19 @@
-# Computer-Science
-Open Source Society University.  Path to a free self-taught education in Computer Science! 
+# Computer Science: Learning Archive
 
+Self-directed computer science study in the OSSU style: intro CS, web technologies, DevOps and automation.
 
-# Curriculum
+## What is in here
 
+- `intro-cs` introductory computer science coursework
+- `Web-Technologies` web platform studies
+- `Devops` DevOps exercises
+- `Automation` automation scripts and studies
 
-## Intro CS
-    Introduction to Programming
-    Introduction to Computer Science
-    Introduction to CS Tools
-    Web Development
+## Status
 
-## Core CS
-    Core programming
-    Core math
-    Core systems
-    Core theory
-    Core applications
-    Core security
+Learning archive, kept public as a record of foundations. Current work is on my profile: senior frontend in fintech, design systems, performance, and AI engineering.
 
-## Advanced CS
+## About the author
 
-    Advanced programming
-    Advanced systems
-    Advanced theory
-    Advanced applications
-
-## Final project
-
-
-### Intro CS
-    Introduction to Programming
-
-    | Courses                   | Status   |
-    | ------------------------- | --------- |
-    | Python for Everyone       | Completed | 
-    | Fundamentals of Computing | Taking    |
+Daniel Philip Johnson, senior frontend engineer moving into AI engineering, based in Truro, Cornwall, UK.
+[GitHub profile](https://github.com/danielphilipjohnson) · [Website](https://danielphilipjohnson.com)
